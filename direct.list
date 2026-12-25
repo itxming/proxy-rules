@@ -1,0 +1,20 @@
+# 个人直连规则集
+# VoWiFi CMLink
+DOMAIN-SUFFIX,cmlink.co.uk
+DOMAIN-SUFFIX,epdg.epc.mnc030.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org
+IP-CIDR,31.94.0.0/16,no-resolve
+# VoWiFi VOXI
+DOMAIN-SUFFIX,voxi.co.uk
+DOMAIN-SUFFIX,epdg.epc.mnc015.mcc234.pub.3gppnetwork.org
+IP-CIDR,88.82.0.0/19,no-resolve
+IP-CIDR,148.252.160.0/19,no-resolve
+# iFAST
+DOMAIN-SUFFIX,ifastgb.com
+DOMAIN-SUFFIX,ifast.com
+DOMAIN-KEYWORD,ifast
+# Apple
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,mzstatic.com
