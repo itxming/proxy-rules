@@ -1,0 +1,17 @@
+name: check-rules
+
+on:
+  push:
+    paths: ["*.list", "scripts/check_rules.py", ".github/workflows/check-rules.yml"]
+  pull_request:
+    paths: ["*.list", "scripts/check_rules.py", ".github/workflows/check-rules.yml"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/check_rules.py
